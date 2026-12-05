@@ -1,0 +1,5 @@
+en:
+  site_settings:
+    moments_tab_enabled: 'Add a Moments tab to the mobile footer navigation. Needs the discourse-shoutbox plugin and the "mobile footer navigation" setting.'
+    moments_tab_primary: "Place the Moments tab right after the forum's tab, ahead of other add-ons, so it stays on the bar instead of under More."
+    moments_tab_icon: "Icon shown on the Moments tab."

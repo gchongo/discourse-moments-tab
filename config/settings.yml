@@ -1,0 +1,15 @@
+moments_tab:
+  moments_tab_enabled:
+    default: true
+    client: true
+  moments_tab_primary:
+    default: true
+    client: true
+    depends_on:
+      - "moments_tab_enabled"
+  moments_tab_icon:
+    default: "compass"
+    type: icon
+    client: true
+    depends_on:
+      - "moments_tab_enabled"
