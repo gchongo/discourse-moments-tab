@@ -5,9 +5,10 @@ Adds a **Moments** tab to Discourse's experimental
 The tab leads to the message board of the
 [discourse-shoutbox](https://github.com/gchongo/discourse-shoutbox) plugin.
 
-It is a small companion plugin: one initializer, three settings, no styles, no
-migrations. It does not change anything in the mobile footer navigation itself —
-it only offers Moments to it, the same way the Boards and Events plugins do.
+It is a small companion plugin: one initializer, one small stylesheet, three
+settings, no migrations. It does not change anything in the mobile footer
+navigation itself — it only offers Moments to it, the same way the Boards and
+Events plugins do.
 
 ## Requirements
 
@@ -77,6 +78,20 @@ shows, and in what order, is the core setting `mobile_footer_navigation_tabs`
 - On a message's page (`/shoutbox/m/:id`) the tab is active, but the page is not
   treated as a nested one: it already carries its own back link, so the header
   does not add a second one.
+
+## Rewind avatar shimmer
+
+While a Discourse Rewind is waiting to be opened, the Rewind plugin lays a
+48px shimmer over the header avatar, placed for core's 40px avatar button.
+This site's theme makes that button 32px and flush with the page's right edge,
+so the shimmer ran past the page and made every page 2px wider than the
+screen. On a phone the page could then be dragged sideways, showing blank
+space beside it — only while logged in, and only while the Rewind notification
+is active.
+
+The plugin's stylesheet centres the shimmer on the avatar
+(`assets/stylesheets/common/moments-tab.scss`). Turning the plugin off turns
+that fix off with it.
 
 ## Notes
 

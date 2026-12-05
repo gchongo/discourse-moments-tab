@@ -1,0 +1,10 @@
+// Discourse Rewind lays a 48px shimmer over the header avatar with its
+// top-left at -4px, which centres it on core's 40px avatar button. This site's
+// theme makes that button 32px and flush with the page's right edge, so the
+// shimmer sat 4px off-centre and ran 12px past the button — and 2px past the
+// page, which let every page be dragged sideways on a phone while a Rewind was
+// waiting. Centre it on the avatar instead.
+body.rewind-notification-active .d-header #toggle-current-user::after {
+  left: -8px;
+  top: -8px;
+}
